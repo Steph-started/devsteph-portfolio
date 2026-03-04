@@ -1,0 +1,416 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primaria: #4f46e5;
+    --secundaria: #7c3aed;
+    --escuro: #0f172a;
+    --maisescuro: #0a0f1c;
+    --claro: #e2e8f0;
+    --vidro: rgba(255, 255, 255, 0.1);
+
+}
+body {
+    background-color: var(--escuro);
+    color: var(--claro);
+    
+}
+
+
+.navegacao { 
+    padding: 1.5rem;
+    background: rgba(15, 23, 42, 0.8);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 2rem;
+}
+.menu-link {
+    color: var(--claro);
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 0;
+}
+.menu-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: var(--primaria);
+    left: 0;
+    bottom: 0;
+    transition: width 0.5s ease;
+}
+.menu-link:hover::after {
+    width: 100%;
+    
+}
+.cabecalho {
+    padding: 6rem 2rem;
+    
+}
+.foto-perfil {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 100px rgba(79, 70, 229, 0.3);
+    border: 2px solid var(--vidro);
+    margin-top: 200px;
+    display: flex;
+    justify-content: left;
+    margin-left: auto;
+     margin-right: 200px;
+
+    
+}
+.titulo-principal {
+    
+    font-size: 2rem;
+    color: var(--primaria);
+    font-weight: bold;
+    text-align: right;
+    margin-left: auto;
+    margin-right: 180px;
+
+}
+.sub-titulo {
+    
+    font-size: 1rem;
+    color: var(--claro);
+    text-align: right;
+    margin-left: auto;
+    margin-right: 200px;
+    
+}
+.inicio {
+    padding: 6rem 2rem;
+}
+
+.inicio-paragrafo {
+    font-size: 1.5rem;
+    color: var(--claro);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.inicio-caixa {
+    padding: 2rem;
+    max-width: 800px;
+    margin-left: 300px;
+    margin-right: auto;
+    margin-top: -250px;
+    border-radius: 16px;
+    border: 1px solid var(--vidro);
+    box-shadow: 0 0 100px rgba(79, 70, 229, 0.3);
+}
+.certificado-python, .certificado-hardware, .certificado-htmlcss, .certificado-linux {
+    width: 100%;
+    height: 150px;
+    max-width: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 1rem;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    margin-top: 200px;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    margin-left: 300px;
+     margin-right: auto;
+    
+    
+}
+.certificado-python:hover, .certificado-hardware:hover, .certificado-htmlcss:hover, .certificado-linux:hover {
+    transform: scale(2);
+
+}
+.sobre {
+    padding: 6rem 2rem;
+}
+.sobre-titulo {
+    font-size: 3rem;
+    color: var(--claro);
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 200px;
+}
+.sobre-caixa {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 16px;
+    border: 1px solid var(--vidro);
+    box-shadow: 0 0 100px rgba(79, 70, 229, 0.3);
+    
+}
+.sobre-paragrafo {
+    text-align: center;
+    font-size: 1.2rem;
+    
+    
+}
+
+.habilidades-titulo {
+    font-size: 1rem;
+    color: var(--claro);
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.habilidades-container {
+    display: flex;
+    justify-content: center; /* Centraliza o grupo de ícones */
+    flex-wrap: wrap;        /* Permite que eles quebrem a linha no celular */
+    gap: 30px;              /* Espaço entre cada habilidade */
+    padding: 20px;
+}
+
+.habilidade-item {
+    display: flex;
+    flex-direction: column; /* Coloca o texto embaixo do ícone */
+    align-items: center;    /* Centraliza o texto com o ícone */
+    transition: transform 0.3s ease;
+}
+
+.habilidade-item:hover {
+    transform: translateY(-5px); /* Efeito de flutuar ao passar o mouse */
+}
+
+.habilidades-icone {
+    width: 40px; /* Aumentei um pouco para melhor visibilidade */
+    height: 40px;
+    object-fit: contain; /* Garante que o ícone não seja cortado */
+    margin-bottom: 8px;
+}
+
+
+.projetos {
+    padding: 6rem 2rem;
+}
+
+.projetos-icone {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.projeto-titulo {
+    margin-top: 300px;
+    text-align: center;
+    font-size: 3rem;
+    color: var(--claro);
+    margin-bottom: 100px;
+    padding: 0 20px;
+    align-items: center;
+    
+}
+.projetos-subtitulo {
+    font-size: 1.2rem;
+    color: var(--primaria);
+    margin-bottom: 4rem;
+    text-align: center;
+}
+.projetos-caixa {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+.projetos-card {
+    background: var(--vidro);
+    padding: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 0 100px rgba(79, 70, 229, 0.3);
+    width: 400px;
+    transition: transform 0.4s ease, filter 0.4s ease, opacity 0.4s ease;
+    cursor: pointer;
+    
+}
+
+.projetos-caixa:hover .projetos-card{
+    filter: blur(4px) grayscale(50%);
+    opacity: 0.5;
+    transform: scale(0.95);
+   
+}
+.projetos-caixa .projetos-card:hover {
+    filter: blur(0) grayscale(0);
+    opacity: 1;
+    transform: scale(1.50); /* Ele cresce levemente */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 10; /* Garante que ele fique na frente dos outros */
+}
+
+
+
+.projetos-paragrafo {
+    font-size: 1rem;
+    color: var(--claro);
+    text-align: center;
+}
+.video-container {
+    position: relative; /* Necessário para o botão se posicionar dentro dele */
+    width: 100%;
+}
+
+.btn-audio {
+    position: relative; /* Para posicionar o botão dentro do container de vídeo */
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.6); /* Fundo escuro semi-transparente */
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+    z-index: 10; /* Garante que fique acima do vídeo */
+}
+
+.btn-audio:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+.contatos {
+    padding: 6rem 2rem;
+    
+}
+.contato-titulo {
+    margin-top: 200px;
+    font-size: 2rem;
+    color: var(--claro);
+    text-align: center;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contato-form {
+    max-width: 700px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+    border: 1px solid var(--vidro);
+    border-radius: 16px;
+    margin-left: auto;
+    margin-right: auto;  
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 100px rgba(79, 70, 229, 0.3);
+    
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    
+}
+.campo-form {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--vidro);
+    color: var(--claro);
+    outline: none;
+    border: 1px solid var(--vidro);
+    
+
+}
+.campo-form:focus {
+    border-color: var(--secundaria);
+    box-shadow: 0 0 10px rgba(79,70,229,0.3);
+}
+.contato-form button {
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primaria);
+    color: var(--claro);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
+}
+.contato-form button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.4);
+}
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    list-style: none;
+}
+.contato-paragrafo {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: var(--claro);
+    text-align: center;
+}
+
+.particulas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.2;
+    background-color: var(--maisescuro);
+    background-image: 
+    radial-gradient(circle at 10% 20%, var(--primeira) 0%, transparent 20%),
+    radial-gradient(circle at 90% 80%, var(--secundaria) 0%, transparent 20%);
+    
+    
+}
+  
+@keyframes flutuar {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.finisher-header {
+    position: fixed; /* Fixa na tela */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Coloca atrás de todos os textos e botões */
+}
